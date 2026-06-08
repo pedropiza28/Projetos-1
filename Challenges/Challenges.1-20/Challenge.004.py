@@ -1,0 +1,6 @@
+x=int(input('Type in anything you want '))
+print(type(x))
+print(f'numeric: {x.isnumeric()}')
+print(f'Alpha: {x.isalpha()}')
+print(f'alphanumeric: {x.isalnum()}')
+print(f'decimal: {x.isdecimal()}')

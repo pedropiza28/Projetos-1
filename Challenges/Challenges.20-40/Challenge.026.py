@@ -1,0 +1,5 @@
+sentence = input("Please enter a sentence: ")
+sentence_upper = sentence.upper()
+print(f"The letter A appears {sentence_upper.count('A')} times in your sentence,", end=' ')
+print(f"the first time it appears is in position {sentence_upper.find('A')}", end= ', while ')
+print(f"the last time it appears is in position {sentence_upper.rfind('A')}.")

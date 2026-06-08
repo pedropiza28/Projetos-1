@@ -1,0 +1,573 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="122c0854-37fd-4f4c-9de0-f866106c8375" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="3ClZHOpj95Oue0ysV8n4vRiMh8H" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.Aula_06.executor": "Run",
+    "Python.Aula_07.executor": "Run",
+    "Python.Challenge.005&6.executor": "Run",
+    "Python.Challenge.008&9.executor": "Run",
+    "Python.Challenge.008.executor": "Run",
+    "Python.Challenge.010.executor": "Run",
+    "Python.Challenge.011&12.G.executor": "Run",
+    "Python.Challenge.011.executor": "Run",
+    "Python.Challenge.016.executor": "Run",
+    "Python.Challenge.017.executor": "Run",
+    "Python.Challenge.018.executor": "Run",
+    "Python.Challenge.019.executor": "Run",
+    "Python.Challenge.020.executor": "Run",
+    "Python.Challenge.022.executor": "Run",
+    "Python.Challenge.023.executor": "Run",
+    "Python.Challenge.024.executor": "Run",
+    "Python.Challenge.026.executor": "Run",
+    "Python.Challenge.027.executor": "Run",
+    "Python.Challenge.028.G.executor": "Run",
+    "Python.Challenge.028.executor": "Run",
+    "Python.Challenge.029.executor": "Run",
+    "Python.Challenge.030.executor": "Run",
+    "Python.Challenge.031.executor": "Run",
+    "Python.Challenge.032.G.executor": "Run",
+    "Python.Challenge.032.executor": "Run",
+    "Python.Challenge.033.executor": "Run",
+    "Python.Challenge.034.executor": "Run",
+    "Python.Challenge.035.executor": "Run",
+    "Python.Challenge.036.G.executor": "Run",
+    "Python.Challenge.036.executor": "Run",
+    "Python.Challenge.038.executor": "Run",
+    "Python.Challenge.041.executor": "Run",
+    "Python.Challenge.044.1.GG.executor": "Run",
+    "Python.Challenge.044.2GG.executor": "Run",
+    "Python.Challenge.044.G.executor": "Run",
+    "Python.Challenge.044.GG.executor": "Run",
+    "Python.Challenge.044.executor": "Run",
+    "Python.Challenge.045.executor": "Run",
+    "Python.Challenge.046.executor": "Run",
+    "Python.Challenge.047.executor": "Run",
+    "Python.Challenge.048.2.executor": "Run",
+    "Python.Challenge.048.executor": "Run",
+    "Python.Challenge.049.executor": "Run",
+    "Python.Challenge.050.executor": "Run",
+    "Python.Challenge.051.executor": "Run",
+    "Python.Challenge.052.executor": "Run",
+    "Python.Challenge.053.2.executor": "Run",
+    "Python.Challenge.053.executor": "Run",
+    "Python.Challenge.054.executor": "Run",
+    "Python.Challenge.055.executor": "Run",
+    "Python.Challenge.056.executor": "Run",
+    "Python.Challenge.057.executor": "Run",
+    "Python.Challenge.058.executor": "Run",
+    "Python.Challenge.059.executor": "Run",
+    "Python.Challenge.060.executor": "Run",
+    "Python.Challenge.061.executor": "Run",
+    "Python.Challenge.062.2.executor": "Run",
+    "Python.Challenge.062.executor": "Run",
+    "Python.Challenge.063.Foda.executor": "Run",
+    "Python.Challenge.063.executor": "Run",
+    "Python.Challenge.066.executor": "Run",
+    "Python.Challenge.067.executor": "Run",
+    "Python.Challenge.068.2.G.executor": "Run",
+    "Python.Challenge.068.2.executor": "Run",
+    "Python.Challenge.068.executor": "Run",
+    "Python.Challenge.069.1.executor": "Run",
+    "Python.Challenge.069.2.executor": "Run",
+    "Python.Challenge.069.executor": "Run",
+    "Python.Challenge.070.executor": "Run",
+    "Python.Challenge.071.executor": "Run",
+    "Python.Challenge.072.executor": "Run",
+    "Python.Challenge.073.executor": "Run",
+    "Python.Challenge.074.executor": "Run",
+    "Python.Challenge.075.executor": "Run",
+    "Python.Challenge.076.executor": "Run",
+    "Python.Challenge.077.2.executor": "Run",
+    "Python.Challenge.077.executor": "Run",
+    "Python.Challenge.078.2.executor": "Run",
+    "Python.Challenge.078.executor": "Run",
+    "Python.Challenge.079.2.executor": "Run",
+    "Python.Challenge.079.executor": "Run",
+    "Python.Challenge.080.executor": "Run",
+    "Python.Challenge.081.executor": "Run",
+    "Python.Challenge.082.executor": "Run",
+    "Python.Challenge.083.2.executor": "Run",
+    "Python.Challenge.083.executor": "Run",
+    "Python.Challenge.084.2.executor": "Run",
+    "Python.Challenge.084.executor": "Run",
+    "Python.Challenge.085.executor": "Run",
+    "Python.Challenge.086.executor": "Run",
+    "Python.Challenge.087.executor": "Run",
+    "Python.Challenge.088.executor": "Run",
+    "Python.Challenge.089.2.executor": "Run",
+    "Python.Challenge.089.executor": "Run",
+    "Python.Challenge.090.executor": "Run",
+    "Python.Challenge.091.executor": "Run",
+    "Python.Challenge.092.executor": "Run",
+    "Python.Challenge.093.2.executor": "Run",
+    "Python.Challenge.093.executor": "Run",
+    "Python.Challenge.094.executor": "Run",
+    "Python.Challenge.095.GG.executor": "Run",
+    "Python.Challenge.095.executor": "Run",
+    "Python.Challenge.096.executor": "Run",
+    "Python.Challenge.097.executor": "Run",
+    "Python.Challenge.098.executor": "Run",
+    "Python.Challenge.099.executor": "Run",
+    "Python.Challenge.100.executor": "Run",
+    "Python.Challenge.101.executor": "Run",
+    "Python.Challenge.102.executor": "Run",
+    "Python.Challenge.103.executor": "Run",
+    "Python.Challenge.104.executor": "Run",
+    "Python.Challenge.105.1.executor": "Run",
+    "Python.Challenge.105.executor": "Run",
+    "Python.Challenge.106.executor": "Run",
+    "Python.Challenge.107.G (1).executor": "Run",
+    "Python.Challenge.107.G.executor": "Run",
+    "Python.Challenge.107.executor": "Run",
+    "Python.Challenge.108.G.executor": "Run",
+    "Python.Challenge.108.executor": "Run",
+    "Python.Challenge.109.GG (1).executor": "Run",
+    "Python.Challenge.109.executor": "Run",
+    "Python.Challenge.109.teste.executor": "Run",
+    "Python.Challenge.110.GGG (1).executor": "Run",
+    "Python.Challenge.110.GGG.executor": "Run",
+    "Python.Challenge.110.executor": "Run",
+    "Python.Challenge.110.teste.executor": "Run",
+    "Python.Challenge.111.executor": "Run",
+    "Python.Challenge0.86.2.executor": "Run",
+    "Python.Class.017.executor": "Run",
+    "Python.Class.07.executor": "Run",
+    "Python.Class.08.1.executor": "Run",
+    "Python.Class.08.2.executor": "Run",
+    "Python.Class.08.executor": "Run",
+    "Python.Class.09.executor": "Run",
+    "Python.Class.10.2.executor": "Run",
+    "Python.Class.10.3.executor": "Run",
+    "Python.Class.10.executor": "Run",
+    "Python.Class.11.executor": "Run",
+    "Python.Class.13.2.executor": "Run",
+    "Python.Class.13.executor": "Run",
+    "Python.Class.14.2.executor": "Run",
+    "Python.Class.14.executor": "Run",
+    "Python.Class.15.executor": "Run",
+    "Python.Class.16.G.executor": "Run",
+    "Python.Class.16.executor": "Run",
+    "Python.Class.18.executor": "Run",
+    "Python.Class.19.executor": "Run",
+    "Python.Class.20.executor": "Run",
+    "Python.Class.21.executor": "Run",
+    "Python.Desafio004.executor": "Run",
+    "Python.Desafio005&6.executor": "Run",
+    "Python.Desafio005.executor": "Run",
+    "Python.Desafio007.executor": "Run",
+    "Python.Exbesta.executor": "Run",
+    "Python.Números.executor": "Run",
+    "Python.numeros.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/ferna/OneDrive/Python",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager" selected="Python.Challenge.112">
+    <configuration name="Challenge.107" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="Python" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="Python 3.14 (Python)" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Challenges/Challenges.100-120" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="C:\Users\ferna\OneDrive\Cursos\Python\Challenges\Challenges.100-120\Challenge.107.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Challenge.108" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="Python" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="Python 3.14 (Python)" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Challenges/Challenges.100-120" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="C:\Users\ferna\OneDrive\Cursos\Python\Challenges\Challenges.100-120\Challenge.108.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Challenge.109.G" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="Python" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="Python 3.14 (Python)" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Challenges/Challenges.100-120" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="C:\Users\ferna\OneDrive\Cursos\Python\Challenges\Challenges.100-120\Challenge.109.G.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Challenge.110.GG" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="Python" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="Python 3.14 (Python)" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Challenges/Challenges.100-120" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="C:\Users\ferna\OneDrive\Cursos\Python\Challenges\Challenges.100-120\Challenge.110.GG.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Challenge.110.GGG" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="Python" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="Python 3.14 (Python)" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Challenges/Challenges.100-120" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="C:\Users\ferna\OneDrive\Cursos\Python\Challenges\Challenges.100-120\Challenge.110.GGG.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Challenge.112" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="Python" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="Python 3.14 (Python)" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Challenges/Challenges.100-120" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="C:\Users\ferna\OneDrive\Cursos\Python\Challenges\Challenges.100-120\Challenge.112.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration default="true" type="PythonConfigurationType" factoryName="Python">
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="Python 3.14 (Python)" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <module name="" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.Challenge.112" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-b63d5a1f7c97-b61e75351b1f-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.22158.340" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="122c0854-37fd-4f4c-9de0-f866106c8375" name="Changes" comment="" />
+      <created>1776962028555</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1776962028555</updated>
+      <workItem from="1776962029731" duration="196000" />
+      <workItem from="1776962247302" duration="3171000" />
+      <workItem from="1776983749751" duration="1806000" />
+      <workItem from="1777045477980" duration="6402000" />
+      <workItem from="1777069755688" duration="1340000" />
+      <workItem from="1777071134229" duration="39000" />
+      <workItem from="1777234000358" duration="11760000" />
+      <workItem from="1777325518469" duration="13000" />
+      <workItem from="1777341360544" duration="4391000" />
+      <workItem from="1777393990156" duration="51000" />
+      <workItem from="1777397378646" duration="2860000" />
+      <workItem from="1777400399867" duration="2379000" />
+      <workItem from="1777498896009" duration="3341000" />
+      <workItem from="1777576251475" duration="41000" />
+      <workItem from="1777576322512" duration="1357000" />
+      <workItem from="1777578257597" duration="3251000" />
+      <workItem from="1777832705267" duration="4782000" />
+      <workItem from="1777904248257" duration="7507000" />
+      <workItem from="1777924294268" duration="872000" />
+      <workItem from="1778000971389" duration="6694000" />
+      <workItem from="1778104761383" duration="12088000" />
+      <workItem from="1778195071037" duration="1333000" />
+      <workItem from="1778366218255" duration="10511000" />
+      <workItem from="1778521946423" duration="29950000" />
+      <workItem from="1779059043655" duration="8781000" />
+      <workItem from="1779146304613" duration="1408000" />
+      <workItem from="1779209144633" duration="4578000" />
+      <workItem from="1779285727138" duration="9248000" />
+      <workItem from="1779379803138" duration="6569000" />
+      <workItem from="1779448445131" duration="903000" />
+      <workItem from="1779664488734" duration="8000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Challenge_068_2_G.coverage" NAME="Challenge.068.2.G Coverage Results" MODIFIED="1778624530390" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.60-80" />
+    <SUITE FILE_PATH="coverage/Class_13_py$Challenge_052.coverage" NAME="Challenge.052 Coverage Results" MODIFIED="1778194839106" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.40-60" />
+    <SUITE FILE_PATH="coverage/Challenge_032_py$Challenge_035.coverage" NAME="Challenge.035 Coverage Results" MODIFIED="1777834321450" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.20-40" />
+    <SUITE FILE_PATH="coverage/Challenge_011_12_G_py$Class_10_2.coverage" NAME="Class.10.2 Coverage Results" MODIFIED="1777503455155" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Classes_Guanabara" />
+    <SUITE FILE_PATH="coverage/Class_09_py$Class_09.coverage" NAME="Class.09 Coverage Results" MODIFIED="1777344159815" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Classes_Guanabara" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Challenge_059.coverage" NAME="Challenge.059 Coverage Results" MODIFIED="1778520980677" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.40-60" />
+    <SUITE FILE_PATH="coverage/Class_07_py$Class_08.coverage" NAME="Class.08 Coverage Results" MODIFIED="1777236679108" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Classes_Guanabara" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Challenge_062.coverage" NAME="Challenge.062 Coverage Results" MODIFIED="1778523285746" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.60-80" />
+    <SUITE FILE_PATH="coverage/Class_13_py$Challenge_049.coverage" NAME="Challenge.049 Coverage Results" MODIFIED="1778108755407" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.40-60" />
+    <SUITE FILE_PATH="coverage/Challenge_088_py$Challenge_089.coverage" NAME="Challenge.089 Coverage Results" MODIFIED="1779381999319" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.80-100" />
+    <SUITE FILE_PATH="coverage/Challenge_032_py$Challenge_036_G.coverage" NAME="Challenge.036.G Coverage Results" MODIFIED="1777912264602" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.20-40" />
+    <SUITE FILE_PATH="coverage/Class_07_py$Challenge_020.coverage" NAME="Challenge.020 Coverage Results" MODIFIED="1777297350517" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges" />
+    <SUITE FILE_PATH="coverage/Aula_07_py$Aula_07.coverage" NAME="Aula_07 Coverage Results" MODIFIED="1777056172868" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Challenge_080_py$Challenge_080.coverage" NAME="Challenge.080 Coverage Results" MODIFIED="1779209886300" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.60-80" />
+    <SUITE FILE_PATH="coverage/Challenge_032_py$Challenge_044.coverage" NAME="Challenge.044 Coverage Results" MODIFIED="1777924163318" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.40-60" />
+    <SUITE FILE_PATH="coverage/Class_017_py$Challenge0_86_2.coverage" NAME="Challenge0.86.2 Coverage Results" MODIFIED="1779317654477" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.80-100" />
+    <SUITE FILE_PATH="coverage/Class_16_G_py$Class_017.coverage" NAME="Class.017 Coverage Results" MODIFIED="1779130716888" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Classes_Guanabara" />
+    <SUITE FILE_PATH="coverage/Challenge_011_12_G_py$Challenge_027.coverage" NAME="Challenge.027 Coverage Results" MODIFIED="1777498907261" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges" />
+    <SUITE FILE_PATH="coverage/Class_07_py$Challenge_016.coverage" NAME="Challenge.016 Coverage Results" MODIFIED="1777237505733" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges" />
+    <SUITE FILE_PATH="coverage/workspace_xml$Desafio004.coverage" NAME="Desafio004 Coverage Results" MODIFIED="1776983638051" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Challenge_080_py$Challenge_081.coverage" NAME="Challenge.081 Coverage Results" MODIFIED="1779210542600" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.80-100" />
+    <SUITE FILE_PATH="coverage/Class_13_py$Challenge_051.coverage" NAME="Challenge.051 Coverage Results" MODIFIED="1778169833025" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.40-60" />
+    <SUITE FILE_PATH="coverage/Desafio004_py$Desafio004.coverage" NAME="Desafio004 Coverage Results" MODIFIED="1776983893656" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Challenge_071.coverage" NAME="Challenge.071 Coverage Results" MODIFIED="1778680252410" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.60-80" />
+    <SUITE FILE_PATH="coverage/Class_07_py$Class_07.coverage" NAME="Class.07 Coverage Results" MODIFIED="1777234013392" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Classes_Guanabara" />
+    <SUITE FILE_PATH="coverage/Aula_07_py$Challenge_008.coverage" NAME="Challenge.008 Coverage Results" MODIFIED="1777069721650" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Class_07_py$Class_08_2.coverage" NAME="Class.08.2 Coverage Results" MODIFIED="1777237391338" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Classes_Guanabara" />
+    <SUITE FILE_PATH="coverage/Class_07_py$Challenge_011_12_G.coverage" NAME="Challenge.011&amp;12.G Coverage Results" MODIFIED="1777317936375" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Challenge_077.coverage" NAME="Challenge.077 Coverage Results" MODIFIED="1778846384705" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.60-80" />
+    <SUITE FILE_PATH="coverage/Class_07_py$Challenge_017.coverage" NAME="Challenge.017 Coverage Results" MODIFIED="1777237919804" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Challenge_077_2.coverage" NAME="Challenge.077.2 Coverage Results" MODIFIED="1778847307419" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.60-80" />
+    <SUITE FILE_PATH="coverage/Challenge_011_12_G_py$Challenge_011_12_G.coverage" NAME="Challenge.011&amp;12.G Coverage Results" MODIFIED="1777400410503" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Challenge_072.coverage" NAME="Challenge.072 Coverage Results" MODIFIED="1778716237642" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.60-80" />
+    <SUITE FILE_PATH="coverage/Challenge_088_py$Challenge_088.coverage" NAME="Challenge.088 Coverage Results" MODIFIED="1779380358782" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.80-100" />
+    <SUITE FILE_PATH="coverage/Class_07_py$Challenge_005_6.coverage" NAME="Challenge.005&amp;6 Coverage Results" MODIFIED="1777237996930" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Challenge_076.coverage" NAME="Challenge.076 Coverage Results" MODIFIED="1778844750861" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.60-80" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Challenge_061.coverage" NAME="Challenge.061 Coverage Results" MODIFIED="1778522715844" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.60-80" />
+    <SUITE FILE_PATH="coverage/Challenge_026_py$Challenge_032.coverage" NAME="Challenge.032 Coverage Results" MODIFIED="1777581277452" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.20-40" />
+    <SUITE FILE_PATH="coverage/Challenge_044_py$Challenge_045.coverage" NAME="Challenge.045 Coverage Results" MODIFIED="1778002423139" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.40-60" />
+    <SUITE FILE_PATH="coverage/Class_07_py$Challenge_018.coverage" NAME="Challenge.018 Coverage Results" MODIFIED="1777239053185" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges" />
+    <SUITE FILE_PATH="coverage/Class_13_py$Challenge_053_2.coverage" NAME="Challenge.053.2 Coverage Results" MODIFIED="1778189415240" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.40-60" />
+    <SUITE FILE_PATH="coverage/Class_09_py$Challenge_026.coverage" NAME="Challenge.026 Coverage Results" MODIFIED="1777400189615" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Challenge_055.coverage" NAME="Challenge.055 Coverage Results" MODIFIED="1778448735265" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.40-60/Exercícos de repetição (refazer)" />
+    <SUITE FILE_PATH="coverage/Challenge_032_py$Challenge_033.coverage" NAME="Challenge.033 Coverage Results" MODIFIED="1777833838372" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.20-40" />
+    <SUITE FILE_PATH="coverage/Challenge_080_py$Challenge_083_2.coverage" NAME="Challenge.083.2 Coverage Results" MODIFIED="1779212933141" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.80-100" />
+    <SUITE FILE_PATH="coverage/Class_13_py$Class_13_2.coverage" NAME="Class.13.2 Coverage Results" MODIFIED="1778105320061" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Classes_Guanabara" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Challenge_063_Foda.coverage" NAME="Challenge.063.Foda Coverage Results" MODIFIED="1778602375694" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.60-80" />
+    <SUITE FILE_PATH="coverage/Challenge_011_12_G_py$Class_10_3.coverage" NAME="Class.10.3 Coverage Results" MODIFIED="1777503935642" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Classes_Guanabara" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Challenge_063.coverage" NAME="Challenge.063 Coverage Results" MODIFIED="1778526523718" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.60-80" />
+    <SUITE FILE_PATH="coverage/Challenge_008_9_py$Challenge_011.coverage" NAME="Challenge.011 Coverage Results" MODIFIED="1777071052054" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Challenge_057.coverage" NAME="Challenge.057 Coverage Results" MODIFIED="1778514444147" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.40-60" />
+    <SUITE FILE_PATH="coverage/Class_13_py$Challenge_048.coverage" NAME="Challenge.048 Coverage Results" MODIFIED="1778108029334" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.40-60" />
+    <SUITE FILE_PATH="coverage/Class_09_py$Challenge_023.coverage" NAME="Challenge.023 Coverage Results" MODIFIED="1777398113532" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges" />
+    <SUITE FILE_PATH="coverage/Class_017_py$Challenge_084.coverage" NAME="Challenge.084 Coverage Results" MODIFIED="1779292948997" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.80-100" />
+    <SUITE FILE_PATH="coverage/Class_13_py$Challenge_044_GG.coverage" NAME="Challenge.044.GG Coverage Results" MODIFIED="1778106767533" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.40-60" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Challenge_069_1.coverage" NAME="Challenge.069.1 Coverage Results" MODIFIED="1778626268358" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.60-80" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Challenge_074.coverage" NAME="Challenge.074 Coverage Results" MODIFIED="1778718496688" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.60-80" />
+    <SUITE FILE_PATH="coverage/Class_13_py$Challenge_054.coverage" NAME="Challenge.054 Coverage Results" MODIFIED="1778194733899" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.40-60" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Challenge_068.coverage" NAME="Challenge.068 Coverage Results" MODIFIED="1778606788151" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.60-80" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Class_16_G.coverage" NAME="Class.16.G Coverage Results" MODIFIED="1778715696215" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Classes_Guanabara" />
+    <SUITE FILE_PATH="coverage/Challenge_026_py$Challenge_029.coverage" NAME="Challenge.029 Coverage Results" MODIFIED="1777580293750" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.20-40" />
+    <SUITE FILE_PATH="coverage/Challenge_032_py$Challenge_041.coverage" NAME="Challenge.041 Coverage Results" MODIFIED="1777913889787" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.20-40" />
+    <SUITE FILE_PATH="coverage/Class_017_py$Challenge_084_2.coverage" NAME="Challenge.084.2 Coverage Results" MODIFIED="1779294331624" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.80-100" />
+    <SUITE FILE_PATH="coverage/Challenge_026_py$Challenge_030.coverage" NAME="Challenge.030 Coverage Results" MODIFIED="1777580306919" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.20-40" />
+    <SUITE FILE_PATH="coverage/Class_13_py$Challenge_044_2GG.coverage" NAME="Challenge.044.2GG Coverage Results" MODIFIED="1778107019850" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.40-60" />
+    <SUITE FILE_PATH="coverage/Aula_07_py$Desafio007.coverage" NAME="Desafio007 Coverage Results" MODIFIED="1777068926787" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Challenge_032_py$Challenge_032.coverage" NAME="Challenge.032 Coverage Results" MODIFIED="1777833159463" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.20-40" />
+    <SUITE FILE_PATH="coverage/Class_13_py$Challenge_046.coverage" NAME="Challenge.046 Coverage Results" MODIFIED="1778107209080" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.40-60" />
+    <SUITE FILE_PATH="coverage/Class_09_py$Challenge_022.coverage" NAME="Challenge.022 Coverage Results" MODIFIED="1777345722744" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Challenge_062_2.coverage" NAME="Challenge.062.2 Coverage Results" MODIFIED="1778524003356" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.60-80" />
+    <SUITE FILE_PATH="coverage/Challenge_080_py$Challenge_083.coverage" NAME="Challenge.083 Coverage Results" MODIFIED="1779211418090" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.80-100" />
+    <SUITE FILE_PATH="coverage/Challenge_032_py$Challenge_038.coverage" NAME="Challenge.038 Coverage Results" MODIFIED="1777913455205" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.20-40" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Challenge_056.coverage" NAME="Challenge.056 Coverage Results" MODIFIED="1778449910115" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.40-60/Exercícos de repetição (refazer)" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Class_15.coverage" NAME="Class.15 Coverage Results" MODIFIED="1778603607731" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Classes_Guanabara" />
+    <SUITE FILE_PATH="coverage/Class_017_py$Challenge_086.coverage" NAME="Challenge.086 Coverage Results" MODIFIED="1779316076425" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.80-100" />
+    <SUITE FILE_PATH="coverage/Class_16_G_py$Challenge_079.coverage" NAME="Challenge.079 Coverage Results" MODIFIED="1779133358705" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.60-80" />
+    <SUITE FILE_PATH="coverage/Class_16_G_py$Challenge_077_2.coverage" NAME="Challenge.077.2 Coverage Results" MODIFIED="1779059140122" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.60-80" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Challenge_060.coverage" NAME="Challenge.060 Coverage Results" MODIFIED="1778521836176" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.40-60" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Challenge_066.coverage" NAME="Challenge.066 Coverage Results" MODIFIED="1778603934844" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.60-80" />
+    <SUITE FILE_PATH="coverage/Challenge_088_py$Challenge_087.coverage" NAME="Challenge.087 Coverage Results" MODIFIED="1779379837974" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.80-100" />
+    <SUITE FILE_PATH="coverage/Aula_07_py$Desafio005_6.coverage" NAME="Desafio005&amp;6 Coverage Results" MODIFIED="1777057446883" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Challenge_044_py$Class_13.coverage" NAME="Class.13 Coverage Results" MODIFIED="1778069157645" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Classes_Guanabara" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Challenge_068_2.coverage" NAME="Challenge.068.2 Coverage Results" MODIFIED="1778607545085" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.60-80" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Class_14.coverage" NAME="Class.14 Coverage Results" MODIFIED="1778452575996" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Classes_Guanabara" />
+    <SUITE FILE_PATH="coverage/Class_07_py$Class_08_1.coverage" NAME="Class.08.1 Coverage Results" MODIFIED="1777237447648" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Classes_Guanabara" />
+    <SUITE FILE_PATH="coverage/Challenge_008_9_py$Challenge_008_9.coverage" NAME="Challenge.008&amp;9 Coverage Results" MODIFIED="1777069932236" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Challenge_032_py$Challenge_028_G.coverage" NAME="Challenge.028.G Coverage Results" MODIFIED="1777904567850" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.20-40" />
+    <SUITE FILE_PATH="coverage/Class_16_G_py$Challenge_078.coverage" NAME="Challenge.078 Coverage Results" MODIFIED="1779061420977" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.60-80" />
+    <SUITE FILE_PATH="coverage/Challenge_088_py$Challenge_089_2.coverage" NAME="Challenge.089.2 Coverage Results" MODIFIED="1779388912214" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.80-100" />
+    <SUITE FILE_PATH="coverage/Challenge_032_py$Class_11.coverage" NAME="Class.11 Coverage Results" MODIFIED="1777837203203" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Classes_Guanabara" />
+    <SUITE FILE_PATH="coverage/Class_017_py$Challenge_087.coverage" NAME="Challenge.087 Coverage Results" MODIFIED="1779318415783" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.80-100" />
+    <SUITE FILE_PATH="coverage/Challenge_026_py$Class_10_3.coverage" NAME="Class.10.3 Coverage Results" MODIFIED="1777578089381" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Classes_Guanabara" />
+    <SUITE FILE_PATH="coverage/Challenge_080_py$Challenge_082.coverage" NAME="Challenge.082 Coverage Results" MODIFIED="1779210772964" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.80-100" />
+    <SUITE FILE_PATH="coverage/Challenge_054_py$Challenge_055.coverage" NAME="Challenge.055 Coverage Results" MODIFIED="1778196072711" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.40-60/Exercícos de repetição (refazer)" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Challenge_070.coverage" NAME="Challenge.070 Coverage Results" MODIFIED="1778627411950" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.60-80" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Challenge_069_2.coverage" NAME="Challenge.069.2 Coverage Results" MODIFIED="1778626087286" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.60-80" />
+    <SUITE FILE_PATH="coverage/Class_017_py$Challenge_085.coverage" NAME="Challenge.085 Coverage Results" MODIFIED="1779310217327" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.80-100" />
+    <SUITE FILE_PATH="coverage/Class_017_py$Class_18.coverage" NAME="Class.18 Coverage Results" MODIFIED="1779286760847" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Classes_Guanabara" />
+    <SUITE FILE_PATH="coverage/Class_16_G_py$Challenge_078_2.coverage" NAME="Challenge.078.2 Coverage Results" MODIFIED="1779132135808" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.60-80" />
+    <SUITE FILE_PATH="coverage/Challenge_032_py$Challenge_032_G.coverage" NAME="Challenge.032.G Coverage Results" MODIFIED="1777904514902" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.20-40" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Challenge_058.coverage" NAME="Challenge.058 Coverage Results" MODIFIED="1778514944810" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.40-60" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Class_14_2.coverage" NAME="Class.14.2 Coverage Results" MODIFIED="1778513468481" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Classes_Guanabara" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Challenge_044_1_GG.coverage" NAME="Challenge.044.1.GG Coverage Results" MODIFIED="1778452615981" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.40-60" />
+    <SUITE FILE_PATH="coverage/Class_09_py$Challenge_024.coverage" NAME="Challenge.024 Coverage Results" MODIFIED="1777398969403" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Challenge_067.coverage" NAME="Challenge.067 Coverage Results" MODIFIED="1778605278322" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.60-80" />
+    <SUITE FILE_PATH="coverage/Aula_07_py$Desafio005.coverage" NAME="Desafio005 Coverage Results" MODIFIED="1777057199449" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Class_13_py$Challenge_053.coverage" NAME="Challenge.053 Coverage Results" MODIFIED="1778179272782" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.40-60" />
+    <SUITE FILE_PATH="coverage/Class_13_py$Challenge_044_1_GG.coverage" NAME="Challenge.044.1.GG Coverage Results" MODIFIED="1778106916900" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.40-60" />
+    <SUITE FILE_PATH="coverage/Challenge_032_py$Challenge_036.coverage" NAME="Challenge.036 Coverage Results" MODIFIED="1777910988130" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.20-40" />
+    <SUITE FILE_PATH="coverage/workspace_xml$Exbesta.coverage" NAME="Exbesta Coverage Results" MODIFIED="1776982928784" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Challenge_073.coverage" NAME="Challenge.073 Coverage Results" MODIFIED="1778717558614" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.60-80" />
+    <SUITE FILE_PATH="coverage/Challenge_026_py$Challenge_028.coverage" NAME="Challenge.028 Coverage Results" MODIFIED="1777579282540" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.20-40" />
+    <SUITE FILE_PATH="coverage/Class_13_py$Challenge_047.coverage" NAME="Challenge.047 Coverage Results" MODIFIED="1778107294590" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.40-60" />
+    <SUITE FILE_PATH="coverage/Challenge_026_py$Challenge_031.coverage" NAME="Challenge.031 Coverage Results" MODIFIED="1777580499070" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.20-40" />
+    <SUITE FILE_PATH="coverage/Class_16_G_py$Challenge_079_2.coverage" NAME="Challenge.079.2 Coverage Results" MODIFIED="1779133724621" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.60-80" />
+    <SUITE FILE_PATH="coverage/Class_07_py$Challenge_019.coverage" NAME="Challenge.019 Coverage Results" MODIFIED="1777240064744" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Challenge_075.coverage" NAME="Challenge.075 Coverage Results" MODIFIED="1778720028937" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.60-80" />
+    <SUITE FILE_PATH="coverage/Class_13_py$Challenge_050.coverage" NAME="Challenge.050 Coverage Results" MODIFIED="1778169621347" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.40-60" />
+    <SUITE FILE_PATH="coverage/Class_13_py$Class_13.coverage" NAME="Class.13 Coverage Results" MODIFIED="1778105047062" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Classes_Guanabara" />
+    <SUITE FILE_PATH="coverage/Class_13_py$Challenge_048_2.coverage" NAME="Challenge.048.2 Coverage Results" MODIFIED="1778108455387" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.40-60" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Challenge_069.coverage" NAME="Challenge.069 Coverage Results" MODIFIED="1778624950923" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.60-80" />
+    <SUITE FILE_PATH="coverage/Class_07_py$Class_09.coverage" NAME="Class.09 Coverage Results" MODIFIED="1777304624134" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Classes_Guanabara" />
+    <SUITE FILE_PATH="coverage/Challenge_011_12_G_py$Class_10.coverage" NAME="Class.10 Coverage Results" MODIFIED="1777501441141" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Classes_Guanabara" />
+    <SUITE FILE_PATH="coverage/Challenge_032_py$Challenge_034.coverage" NAME="Challenge.034 Coverage Results" MODIFIED="1777834232638" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.20-40" />
+    <SUITE FILE_PATH="coverage/Challenge_044_py$Challenge_044.coverage" NAME="Challenge.044 Coverage Results" MODIFIED="1778001380785" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.40-60" />
+    <SUITE FILE_PATH="coverage/Challenge_008_9_py$Challenge_010.coverage" NAME="Challenge.010 Coverage Results" MODIFIED="1777070234948" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/workspace_xml$Aula_06.coverage" NAME="Aula_06 Coverage Results" MODIFIED="1776963945000" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/Challenge_044_py$Challenge_044_G.coverage" NAME="Challenge.044.G Coverage Results" MODIFIED="1778070012888" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Challenges/Challenges.40-60" />
+    <SUITE FILE_PATH="coverage/Challenge_044_1_GG_py$Class_16.coverage" NAME="Class.16 Coverage Results" MODIFIED="1778713693846" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Classes_Guanabara" />
+  </component>
+</project>

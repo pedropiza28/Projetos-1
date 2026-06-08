@@ -1,0 +1,5 @@
+n = (input('Type in any number from 0 to 9999: '))
+print(f'The digit that represents the thousands is {n[0]}',end=', ')
+print(f'the digit that represents the hundreds is {n[1]}',end=', ')
+print(f'while the one that represents the tens is {n[2]}',end=', and finally, ')
+print(f'the units are represented by the digit {n[3]}!')

@@ -1,0 +1,7 @@
+name = input('Whats your name? ')
+print(f'Your name, capitalized, is: {name.title()},',end=' and, ')
+print(f'on full lower case it is: {name.lower()}')
+without_spaces = name.replace(' ', '')
+print(f'Also, the amount of letters that compose it is: {len(without_spaces)},',end=' and, ')
+divided = name.split()
+print(f'the amount that composes your first name is: {len(divided[0])}')
